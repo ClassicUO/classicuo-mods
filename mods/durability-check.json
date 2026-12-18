@@ -1,6 +1,6 @@
 {
   "name": "durability-check",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "abi": "5",
   "description": "Equipment durability tracker: movable, resizable panel of worn items with hit points, amber/red bars at warn/danger thresholds, overall %, journal alerts when an item drops a band, hover tooltip, double-click to unequip into the backpack.",
   "authors": [
@@ -9,6 +9,6 @@
   ],
   "repository": "https://github.com/andreakarasho/durability-check-mod",
   "license": "BSD-2-Clause",
-  "download": "https://github.com/andreakarasho/durability-check-mod/releases/download/v0.2.0/durability-check.zip",
-  "sha256": "93686ec686cb7ff4efc66e2073f1e282104d8dbcc66acc0909cb27eb28f60b19"
+  "download": "https://github.com/andreakarasho/durability-check-mod/releases/download/v0.3.0/durability-check.zip",
+  "sha256": "27b57e78cd7cad62ccf8e34f07f5ddf1abb885d606bdbf7ea707e7798cd7d0ee"
 }

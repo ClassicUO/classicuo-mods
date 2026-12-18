@@ -1,6 +1,6 @@
 {
   "name": "grid-containers",
-  "version": "0.2.1",
+  "version": "0.3.0",
   "abi": "5",
   "description": "Grid container windows: resizable panel, search and sort, pins, free placement, quick move (Ctrl+click) and multi-move (Shift+drag), plus corpse grid. Replaces the client's classic container windows while on.",
   "authors": [
@@ -9,6 +9,6 @@
   ],
   "repository": "https://github.com/andreakarasho/grid-containers-mod",
   "license": "BSD-2-Clause",
-  "download": "https://github.com/andreakarasho/grid-containers-mod/releases/download/v0.2.1/grid-containers.zip",
-  "sha256": "4d103a0b99a873c602749722446f4992a2c7d66eb0830e0adfd3e8c0f2c488a0"
+  "download": "https://github.com/andreakarasho/grid-containers-mod/releases/download/v0.3.0/grid-containers.zip",
+  "sha256": "1f923966ad6a8f7b7c043fcf68bacd9d3a75a6cdaeb779c69b97e5a69ec867cb"
 }

@@ -1,6 +1,6 @@
 {
   "name": "ultimalive",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "abi": "5",
   "description": "UltimaLive for shards that edit the map while you play: answers the server's block checks and redraws the land and statics it sends. Blocks are cached per shard, so a relog only downloads what changed.",
   "authors": [
@@ -8,6 +8,6 @@
   ],
   "repository": "https://github.com/andreakarasho/ultimalive-mod",
   "license": "BSD-2-Clause",
-  "download": "https://github.com/andreakarasho/ultimalive-mod/releases/download/v0.2.0/ultimalive.zip",
-  "sha256": "edce24eea4f6cb6fabd24a1c3a8f1bc57d645334e95f7871a189788a75728258"
+  "download": "https://github.com/andreakarasho/ultimalive-mod/releases/download/v0.3.0/ultimalive.zip",
+  "sha256": "e7ca3263af48f503cbf4186aeaeec2b0b18af1f8f268d43f663975dbb90f8af2"
 }

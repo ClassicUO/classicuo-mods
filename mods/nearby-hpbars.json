@@ -1,6 +1,6 @@
 {
   "name": "nearby-hpbars",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "abi": "5",
   "description": "Nearby mobiles health list: distance, HP % and notoriety colour per row, notoriety filters, follow, and two configurable quick-action buttons per mobile (Bandage, Heal, Greater Heal, Cure, Arch Cure, Remove Curse, Close Wounds, Cleansing Winds) that act on the current target cursor or cast/use directly. Collapsible, resizable, movable window.",
   "authors": [
@@ -9,6 +9,6 @@
   ],
   "repository": "https://github.com/andreakarasho/nearby-hpbars-mod",
   "license": "BSD-2-Clause",
-  "download": "https://github.com/andreakarasho/nearby-hpbars-mod/releases/download/v0.2.0/nearby-hpbars.zip",
-  "sha256": "8dad7a9177d8f55693b540fabf1a3c6db257b67bf0ee4fd0a400ad371bcfc7f0"
+  "download": "https://github.com/andreakarasho/nearby-hpbars-mod/releases/download/v0.3.0/nearby-hpbars.zip",
+  "sha256": "1f0cf2ca51a84ae7b171af35d0ddbd5147dfc0ca192f4b39a1872289768b78df"
 }
