@@ -82,6 +82,19 @@
       "license": "BSD-2-Clause",
       "download": "https://github.com/andreakarasho/ultimalive-mod/releases/download/v0.2.0/ultimalive.zip",
       "sha256": "edce24eea4f6cb6fabd24a1c3a8f1bc57d645334e95f7871a189788a75728258"
+    },
+    {
+      "name": "uos",
+      "version": "0.1.0",
+      "abi": "5",
+      "description": "A replica of the UO Steam assistant: hotkeys, macros, agents, targeting and snapshots.",
+      "authors": [
+        "andreakarasho"
+      ],
+      "repository": "https://github.com/andreakarasho/uos-mod",
+      "license": "Proprietary",
+      "download": "https://github.com/andreakarasho/uos-mod/releases/download/v0.1.0/uos.zip",
+      "sha256": "3fe1e87bfe7fbc60cbb9f8d6c35038a3ec767564b676a411d05acd2fe2cd8486"
     }
   ]
 }
