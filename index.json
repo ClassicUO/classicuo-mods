@@ -2,7 +2,7 @@
   "mods": [
     {
       "name": "durability-check",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "abi": "5",
       "description": "Equipment durability tracker: movable, resizable panel of worn items with hit points, amber/red bars at warn/danger thresholds, overall %, journal alerts when an item drops a band, hover tooltip, double-click to unequip into the backpack.",
       "authors": [
@@ -11,12 +11,12 @@
       ],
       "repository": "https://github.com/andreakarasho/durability-check-mod",
       "license": "BSD-2-Clause",
-      "download": "https://github.com/andreakarasho/durability-check-mod/releases/download/v0.2.0/durability-check.zip",
-      "sha256": "93686ec686cb7ff4efc66e2073f1e282104d8dbcc66acc0909cb27eb28f60b19"
+      "download": "https://github.com/andreakarasho/durability-check-mod/releases/download/v0.3.0/durability-check.zip",
+      "sha256": "27b57e78cd7cad62ccf8e34f07f5ddf1abb885d606bdbf7ea707e7798cd7d0ee"
     },
     {
       "name": "grid-containers",
-      "version": "0.2.1",
+      "version": "0.3.0",
       "abi": "5",
       "description": "Grid container windows: resizable panel, search and sort, pins, free placement, quick move (Ctrl+click) and multi-move (Shift+drag), plus corpse grid. Replaces the client's classic container windows while on.",
       "authors": [
@@ -25,12 +25,12 @@
       ],
       "repository": "https://github.com/andreakarasho/grid-containers-mod",
       "license": "BSD-2-Clause",
-      "download": "https://github.com/andreakarasho/grid-containers-mod/releases/download/v0.2.1/grid-containers.zip",
-      "sha256": "4d103a0b99a873c602749722446f4992a2c7d66eb0830e0adfd3e8c0f2c488a0"
+      "download": "https://github.com/andreakarasho/grid-containers-mod/releases/download/v0.3.0/grid-containers.zip",
+      "sha256": "1f923966ad6a8f7b7c043fcf68bacd9d3a75a6cdaeb779c69b97e5a69ec867cb"
     },
     {
       "name": "journal",
-      "version": "0.7.0",
+      "version": "0.8.0",
       "abi": "5",
       "description": "Tabbed, resizable system-log window: All/Sys/Chat/Party/Guild plus custom tabs, hue/hide rules, overhead speech, wheel scrollback, UO fonts, fades in on hover, click-through when idle. Replaces the client's built-in log.",
       "authors": [
@@ -39,12 +39,12 @@
       ],
       "repository": "https://github.com/andreakarasho/cuo-journal-mod",
       "license": "BSD-2-Clause",
-      "download": "https://github.com/andreakarasho/cuo-journal-mod/releases/download/v0.7.0/journal.zip",
-      "sha256": "cdbbfc4298add0f32162cee3530e64df296def00776ea01fa2df16a303ba347c"
+      "download": "https://github.com/andreakarasho/cuo-journal-mod/releases/download/v0.8.0/journal.zip",
+      "sha256": "30d11b80bc8d2a7145c1ebed1b6a0ef19e01a186c7968749508bde06f63d1e5a"
     },
     {
       "name": "legacy-plugins",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "abi": "5",
       "description": "Runs the classic assistant plugins on the new client: packet hooks, hotkeys, walking, spells and abilities. Windows desktop only.",
       "authors": [
@@ -53,12 +53,12 @@
       ],
       "repository": "https://github.com/andreakarasho/legacy-plugin-mod",
       "license": "BSD-2-Clause",
-      "download": "https://github.com/andreakarasho/legacy-plugin-mod/releases/download/v0.2.0/legacy-plugins.zip",
-      "sha256": "2dcb1685d5b5b85529f5535be43dfa2914aae7f4135b467eb55a77ac647c110a"
+      "download": "https://github.com/andreakarasho/legacy-plugin-mod/releases/download/v0.3.0/legacy-plugins.zip",
+      "sha256": "235cc5ecc52ca3b970065f6873223d777895a5083297b676253343656af17771"
     },
     {
       "name": "nearby-hpbars",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "abi": "5",
       "description": "Nearby mobiles health list: distance, HP % and notoriety colour per row, notoriety filters, follow, and two configurable quick-action buttons per mobile (Bandage, Heal, Greater Heal, Cure, Arch Cure, Remove Curse, Close Wounds, Cleansing Winds) that act on the current target cursor or cast/use directly. Collapsible, resizable, movable window.",
       "authors": [
@@ -67,12 +67,12 @@
       ],
       "repository": "https://github.com/andreakarasho/nearby-hpbars-mod",
       "license": "BSD-2-Clause",
-      "download": "https://github.com/andreakarasho/nearby-hpbars-mod/releases/download/v0.2.0/nearby-hpbars.zip",
-      "sha256": "8dad7a9177d8f55693b540fabf1a3c6db257b67bf0ee4fd0a400ad371bcfc7f0"
+      "download": "https://github.com/andreakarasho/nearby-hpbars-mod/releases/download/v0.3.0/nearby-hpbars.zip",
+      "sha256": "1f0cf2ca51a84ae7b171af35d0ddbd5147dfc0ca192f4b39a1872289768b78df"
     },
     {
       "name": "ultimalive",
-      "version": "0.2.0",
+      "version": "0.3.0",
       "abi": "5",
       "description": "UltimaLive for shards that edit the map while you play: answers the server's block checks and redraws the land and statics it sends. Blocks are cached per shard, so a relog only downloads what changed.",
       "authors": [
@@ -80,8 +80,8 @@
       ],
       "repository": "https://github.com/andreakarasho/ultimalive-mod",
       "license": "BSD-2-Clause",
-      "download": "https://github.com/andreakarasho/ultimalive-mod/releases/download/v0.2.0/ultimalive.zip",
-      "sha256": "edce24eea4f6cb6fabd24a1c3a8f1bc57d645334e95f7871a189788a75728258"
+      "download": "https://github.com/andreakarasho/ultimalive-mod/releases/download/v0.3.0/ultimalive.zip",
+      "sha256": "e7ca3263af48f503cbf4186aeaeec2b0b18af1f8f268d43f663975dbb90f8af2"
     },
     {
       "name": "uos",
