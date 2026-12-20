@@ -1,6 +1,6 @@
 {
   "name": "uos",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "abi": "5",
   "description": "A replica of the UO Steam assistant: hotkeys, macros, agents, targeting and snapshots.",
   "authors": [
@@ -8,6 +8,6 @@
   ],
   "repository": "https://github.com/andreakarasho/uos-mod",
   "license": "Proprietary",
-  "download": "https://github.com/andreakarasho/uos-mod/releases/download/v0.1.2/uos.zip",
-  "sha256": "0dff8302a6839729eb3f5eefb2f8026d61f9f41a29e6069f150e249879807f90"
+  "download": "https://github.com/andreakarasho/uos-mod/releases/download/v0.1.3/uos.zip",
+  "sha256": "b8a27c35edd8f56fa1b67496ea946b9e69677dc08197821daede7d6d6600e1f3"
 }
